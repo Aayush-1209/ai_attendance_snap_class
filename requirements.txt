@@ -7,7 +7,8 @@ pandas
 
 
 scikit-learn
-dlib-bin
+dlib-bin ; sys_platform == 'win32'
+dlib ; sys_platform != 'win32'
 
 librosa
 resemblyzer
